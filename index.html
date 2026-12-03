@@ -2082,7 +2082,7 @@ function renderRooms(){
       ${repairSection}
       <div class="rc-acts" style="margin-top:6px;">
         ${s!=='paid'?`<button class="btn btn-sm btn-success" onclick="setStatus('${r.id}','paid')">✓ 租金已付</button>`:''}
-        // ${s==='unpaid'?`<button class="btn btn-sm btn-warn" onclick="setStatus('${r.id}','partial')">部分</button>`:''}
+        <!-- ${s==='unpaid'?`<button class="btn btn-sm btn-warn" onclick="setStatus('${r.id}','partial')">部分</button>`:''} -->
         ${s!=='unpaid'?`<button class="btn btn-sm" onclick="setStatus('${r.id}','unpaid')">撤銷</button>`:''}
         ${canEdit?`<button class="btn btn-sm" onclick="openRoomModal('${r.id}')">編輯</button><button class="btn btn-sm" onclick="openContract('${r.id}')" style="background:var(--green);color:#fff;" title="電子合約">📄 合約</button>`:''}
               ${canEdit?`<button class="btn btn-sm" onclick="checkoutRoom('${r.id}')" style="background:#f97316;color:#fff;">退租</button>`:''}
